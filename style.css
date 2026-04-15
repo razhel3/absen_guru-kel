@@ -1,0 +1,412 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #b4ffe0, #2fed3f);
+    padding: 30px;
+    color: #333;
+}
+.logo-img {
+    width: 140px;
+    border-radius: 50%;
+    background: white;
+    padding: 8px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.4);
+    animation: zoomIn 2s ease;
+}
+.logo-img {
+    width: 140px;
+    border-radius: 50%;
+    background: white;
+    padding: 8px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.4);
+    animation: zoomIn 2s ease, float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+/* Status Warna */
+.status-hadir {
+    background: #2ecc71;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.status-izin {
+    background: #f39c12;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.status-sakit {
+    background: #3498db;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.status-alpa {
+    background: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+select:focus,
+input:focus {
+    outline: none;
+    border: 1px solid #2ac5a1;
+    box-shadow: 0 0 5px rgba(84, 118, 177, 0.4);
+}
+
+button {
+    width: 100%;
+    font-weight: bold;
+}
+
+/* Title */
+h2 {
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #2a5298;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2e77ff;
+}
+.btn-danger {
+    background: #28ece8;
+}
+
+.btn-danger:hover {
+    background: #c0392b;
+}
+.btn-edit {
+    background: #27ae60;
+}
+
+.btn-edit:hover {
+    background: #1e8449;
+}
+.pagination {
+    margin-top: 20px;
+}
+
+.pagination a {
+    padding: 8px 12px;
+    margin: 3px;
+    background: #a3c5ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.pagination a.active {
+    background: #1dc74a;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background: #a3e021;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+    background: #f2f2f2;
+}
+
+/* Form */
+form {
+    margin-top: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #2a5298;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #b4ffe0, #2fed3f);
+    padding: 30px;
+    color: #333;
+}
+.logo-img {
+    width: 140px;
+    border-radius: 50%;
+    background: white;
+    padding: 8px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.4);
+    animation: zoomIn 2s ease;
+}
+.logo-img {
+    width: 140px;
+    border-radius: 50%;
+    background: white;
+    padding: 8px;
+    box-shadow: 0 0 25px rgba(255,255,255,0.4);
+    animation: zoomIn 2s ease, float 3s infinite ease-in-out;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0); }
+}
+/* Container */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+/* Status Warna */
+.status-hadir {
+    background: #2ecc71;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.status-izin {
+    background: #f39c12;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.status-sakit {
+    background: #3498db;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+
+.status-alpa {
+    background: #e74c3c;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 6px;
+}
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 5px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+select:focus,
+input:focus {
+    outline: none;
+    border: 1px solid #2ac5a1;
+    box-shadow: 0 0 5px rgba(84, 118, 177, 0.4);
+}
+
+button {
+    width: 100%;
+    font-weight: bold;
+}
+
+/* Title */
+h2 {
+    margin-bottom: 20px;
+    color: #1e3c72;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #2a5298;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2e77ff;
+}
+.btn-danger {
+    background: #28ece8;
+}
+
+.btn-danger:hover {
+    background: #c0392b;
+}
+.btn-edit {
+    background: #27ae60;
+}
+
+.btn-edit:hover {
+    background: #1e8449;
+}
+.pagination {
+    margin-top: 20px;
+}
+
+.pagination a {
+    padding: 8px 12px;
+    margin: 3px;
+    background: #a3c5ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.pagination a.active {
+    background: #1dc74a;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+table th {
+    background: #a3e021;
+    color: white;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+table tr:hover {
+    background: #f2f2f2;
+}
+
+/* Form */
+form {
+    margin-top: 20px;
+}
+
+input, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #2a5298;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1e3c72;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
